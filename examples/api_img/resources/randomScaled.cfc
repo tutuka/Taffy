@@ -1,4 +1,4 @@
-<cfcomponent extends="Taffy.core.resource" taffy_uri="/placekitten/{width}/{height}">
+<cfcomponent extends="taffy.core.resource" taffy_uri="/placekitten/{width}/{height}">
 
 	<cfdirectory action="list" directory="#expandPath('./images')#" name="variables.images" />
 	<cfset variables.fileTypes = { jpg="image/jpeg", jpeg="image/jpeg", gif="image/gif", png="image/png", bmp="image/bmp" } />
